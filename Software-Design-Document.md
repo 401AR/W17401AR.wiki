@@ -4,7 +4,7 @@
 
 ## Sequence Diagram
 
-![Sequence Diagram](https://github.com/401AR/IMAGES/blob/master/401ar_UML_Sequence-page-001.jpg)
+![Sequence Diagram](https://github.com/401AR/IMAGES/blob/master/401_Sequence_Diagram.png)
 
 ## Component Diagram
 
