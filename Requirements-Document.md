@@ -14,4 +14,4 @@ Our client currently uses a baby mannequin to train medical students.  While use
 
 ## Storyboarding
 
-![](file:///Users/gemmamarcinkoski/Documents/CMPUT%20401/401%20storyboard2.pdf)
+![Storyboard Image](file:///Users/gemmamarcinkoski/Documents/CMPUT%20401/file-page1.jpg)
