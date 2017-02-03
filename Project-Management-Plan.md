@@ -5,32 +5,6 @@
 ![project management 1](https://github.com/401AR/IMAGES/blob/master/project%20management%201.png)
 ![project management 2](https://github.com/401AR/IMAGES/blob/master/project%20management%202.png)
 
-
-
-## Team Roles
-
-Github has been set up with a full list of tasks as issues, and each of these issues will be assigned to team members at the start of each sprint.  At that time, these tasks will be added in a generalized form here.
-
-**Note:** All programming tasks are to be completed in pairs (paired programming).
-
-**Avery Tan**
-* UML, AR Research
-
-**Christopher Hegberg**
-* UML, AR Research
-
-**Gemma Marcinkoski**
-* Project management, GANTT Charts, management visuals, and documentation
-
-**Michael Morris**
-* Project management and documentation
-
-**Patricia Juarez**
-* Documentation, Use Cases, AR Research
-
-
-
-
 ### Full Breakdown of Known Tasks
 
 * Research what features we can’t use in unity due to AR restrictions
@@ -63,4 +37,28 @@ Github has been set up with a full list of tasks as issues, and each of these is
 
 * Could have: Animated texture support
 * Could have: Animated baby
+
+
+
+## Team Roles
+
+Github has been set up with a full list of tasks as issues, and each of these issues will be assigned to team members at the start of each sprint.  At that time, these tasks will be added in a generalized form here.
+
+**Note:** All programming tasks are to be completed in pairs (paired programming).
+
+**Avery Tan**
+* UML, AR Research
+
+**Christopher Hegberg**
+* UML, AR Research
+
+**Gemma Marcinkoski**
+* Project management, GANTT Charts, management visuals, and documentation
+
+**Michael Morris**
+* Project management and documentation
+
+**Patricia Juarez**
+* Documentation, Use Cases, AR Research
+
 
