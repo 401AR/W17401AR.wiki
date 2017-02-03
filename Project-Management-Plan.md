@@ -12,15 +12,15 @@ Github has been set up with a full list of tasks as issues, and each of these is
 **Note:** All programming tasks are to be completed in pairs (paired programming).
 
 **Avery Tan**
-*UML, AR Research
+* UML, AR Research
 **Christopher Hegberg**
-*UML, AR Research
+* UML, AR Research
 **Gemma Marcinkoski**
-*Project management, GANTT Charts, management visuals, and documentation
+* Project management, GANTT Charts, management visuals, and documentation
 **Michael Morris**
-*Project management and documentation
+* Project management and documentation
 **Patricia Juarez**
-*Documentation, Use Cases, AR Research
+* Documentation, Use Cases, AR Research
 
 
 ### Full Breakdown of Known Tasks
