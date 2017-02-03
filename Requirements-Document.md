@@ -16,3 +16,76 @@ Our client currently uses a baby mannequin to train medical students.  While use
 
 ![Storyboard Image](IMAGES/401 storyboard2.pdf)
 
+## Use Cases
+
+**Use case 1: TURN ON/OFF AR SIMULATION**
+
+Brief:
+As a trainer, I want to turn the AR feature shown through the glasses ON or OFF to initiate the simulation. 
+
+Actor:
+Trainer
+Trainee
+
+Post-Conditions:
+Success Guarantees: 
+If OFF: trainee sees the mannequin’s skin as the default skin tone. 
+If ON: trainee sees the trainer-selected AR view. 
+
+Pre-conditions:
+Personal PC runs Windows 10. 
+All system components are on. 
+The mannequin’s skin tone has a pre-set default value (OFF).
+The trainer has selected a AR view. (ON)
+Trainee is wearing the glasses?? 
+
+Triggers:
+Trainer clicks on the ON/OFF switch on the desktop GUI.
+
+Basic Flow:
+1. Trainer moves switch from OFF to ON. 
+2. Trainee looks at the mannequin through the glasses for QR code detection.
+
+Alternate Flow:
+Trainer moves switch from ON to OFF. 
+
+Exceptions: 
+1.1. The connection between the desktop system and the glasses is lost
+2.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
+
+
+**Use case 2: CHANGE MANNEQUIN’S SKIN TONE**
+
+Brief:
+As a trainer, I want to choose the mannequin’s skin tone in order to simulate various medical conditions. 
+
+Actor:
+Trainer
+Trainee
+
+Post-Conditions:
+Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.
+
+Pre-conditions:
+Personal PC runs Windows 10. 
+All system components are on. 
+AR view has been loaded to the system.
+AR view is available for choosing on the menu.
+The ON/OFF feature is working.
+Trainee is wearing the glasses.
+
+Triggers:
+ Trainer moves the switch from OFF to ON on the desktop GUI.
+
+Basic Flow:
+1. Trainer selects an area from the ‘Area Menu’.
+2. Trainer selects an option from a ‘Skin Tone Menu’.
+3. Trainer moves switch from OFF to ON.
+4. Trainee looks at the mannequin through the glasses.
+
+Exceptions: 
+1.1. No area selection: Show error message informing that area selection is required. 
+2.2. No skin tone selected: Show error message informing that skin tone  selection is required. 
+4.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
+
+
