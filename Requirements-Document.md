@@ -14,7 +14,7 @@ Our client currently uses a baby mannequin to train medical students.  While use
 
 ## Storyboarding
 
-![Storyboard Image](IMAGES/401 storyboard2.pdf)
+![storyboard](https://github.com/401AR/IMAGES/blob/master/storyboard.jpg)
 
 ## Use Cases
 
