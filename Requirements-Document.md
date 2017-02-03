@@ -219,6 +219,8 @@ Exceptions:
 Extensions:
 Handle a specific component of the mannequin while the rest stays in place. 
 
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDiagram-1.jpg)
+
 ## Technical Resources
 
 The baby model and texture deliverables must be editable so the client can extend system functionality to include more conditions and mannequins in the future.
