@@ -218,7 +218,37 @@ Exceptions:
 1.1.  The glasses are not able to detect the QR codes and map the AR textures to it.   
 
 Extensions:
-Handle a specific component of the mannequin while the rest stays in place.   
+Handle a specific component of the mannequin while the rest stays in place.  
+
+
+** Use case 7:   ADD A DESIGN **  
+
+Brief:
+As a trainer, I want to add a design (skin tone or affection) to the menus.   
+Actor:
+Trainer  
+Post-Conditions:
+Success guarantee: Design added is selectable in the Menus.   
+Pre-conditions:
+Personal PC runs Windows 10.   
+All system components are on.   
+Design is a .jpeg file.  
+
+Triggers:
+Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
+Basic Flow:
+Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
+System prompts trainer to choose a file from PC.  
+Trainer selects desired file from PC and clicks ‘Open’.  
+System loads the design file and informs status (success/failure).  
+
+Exceptions: 
+3.1.  There are no .jpeg files in PC.  
+4.2.  JPEG file could not be loaded. System informs failure status.   
+Extensions:
+Add design to Skin Tone Menu.  
+Add design to Localized Affection Menu.  
+
 
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDiagram-1.jpg)
 
