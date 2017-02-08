@@ -1,4 +1,4 @@
-****# Project Overview
+********# Project Overview
 
 Our client currently uses a baby mannequin to train medical students.  While useful, it cannot simulate dynamic symptoms, such as a spreading rash, without damaging the mannequin.  Subsequently, we are developing an augmented reality project that overlays textures on a virtual baby, mapping these textures to QR codes affixed to the mannequin.  These projections can be changed by a moderator working on a personal computer.  Projected textures will be visible to the user wearing the AR glasses and the moderator (in the form of a preview).  Our user base consists of medical students, simulation training personnel, TAs, and professors, and is used to assess students ability to accurately diagnose infants in emergency simulations. AR has the potential to improve grading of medical students, improve student knowledge retention, and could be scaled up to train for any number of medical simulations.
 
@@ -221,21 +221,21 @@ Extensions:
 Handle a specific component of the mannequin while the rest stays in place.  
 
 
-** Use case 7:   ADD A DESIGN **  
+**Use case 7:   ADD A DESIGN**
 
-Brief:
-As a trainer, I want to add a design (skin tone or affection) to the menus.   
-Actor:
-Trainer  
-Post-Conditions:
-Success guarantee: Design added is selectable in the Menus.   
+Brief:As a trainer, I want to add a design (skin tone or affection) to the menus.   
+
+Actor:Trainer  
+
+Post-Conditions:Success guarantee: Design added is selectable in the Menus. 
+  
 Pre-conditions:
 Personal PC runs Windows 10.   
 All system components are on.   
 Design is a .jpeg file.  
 
-Triggers:
-Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
+Triggers:Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
+
 Basic Flow:
 Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
 System prompts trainer to choose a file from PC.  
@@ -245,6 +245,7 @@ System loads the design file and informs status (success/failure).
 Exceptions: 
 3.1.  There are no .jpeg files in PC.  
 4.2.  JPEG file could not be loaded. System informs failure status.   
+
 Extensions:
 Add design to Skin Tone Menu.  
 Add design to Localized Affection Menu.  
