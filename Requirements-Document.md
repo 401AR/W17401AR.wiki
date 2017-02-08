@@ -21,30 +21,30 @@ Our client currently uses a baby mannequin to train medical students.  While use
 **Use case 1: TURN ON/OFF AR SIMULATION**
 
 Brief:
-As a trainer, I want to turn the AR feature shown through the glasses ON or OFF to initiate the simulation. 
+As a trainer, I want to turn the AR feature shown through the glasses ON or OFF to initiate the simulation.  
 
 Actor:
 Trainer
-Trainee
+Trainee  
 
 Post-Conditions:
-Success Guarantees: 
-If OFF: trainee sees the mannequin’s skin as the default skin tone. 
-If ON: trainee sees the trainer-selected AR view. 
+Success Guarantees:
+If OFF: trainee sees the mannequin’s skin as the default skin tone.   
+If ON: trainee sees the trainer-selected AR view.   
 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-The mannequin’s skin tone has a pre-set default value (OFF).
-The trainer has selected a AR view. (ON)
-Trainee is wearing the glasses?? 
+Personal PC runs Windows 10.   
+All system components are on.   
+The mannequin’s skin tone has a pre-set default value (OFF).  
+The trainer has selected a AR view. (ON)  
 
 Triggers:
-Trainer clicks on the ON/OFF switch on the desktop GUI.
+Trainer clicks on the ON/OFF switch on the desktop GUI.  
+
 
 Basic Flow:
-1. Trainer moves switch from OFF to ON. 
-2. Trainee looks at the mannequin through the glasses for QR code detection.
+1. Trainer moves switch from OFF to ON.   
+2. Trainee looks at the mannequin through the glasses for QR code detection.  
 
 Alternate Flow:
 Trainer moves switch from ON to OFF. 
