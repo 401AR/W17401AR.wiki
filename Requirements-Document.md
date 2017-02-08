@@ -225,16 +225,16 @@ Handle a specific component of the mannequin while the rest stays in place.
 
 Brief:As a trainer, I want to add a design (skin tone or affection) to the menus.   
 
-Actor:Trainer  
+Actor: Trainer  
 
-Post-Conditions:Success guarantee: Design added is selectable in the Menus. 
+Post-Conditions: Success guarantee: Design added is selectable in the Menus. 
   
 Pre-conditions:
 Personal PC runs Windows 10.   
 All system components are on.   
 Design is a .jpeg file.  
 
-Triggers:Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
+Triggers: Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
 
 Basic Flow:
 Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
