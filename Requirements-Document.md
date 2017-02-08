@@ -1,4 +1,4 @@
-# Project Overview
+****# Project Overview
 
 Our client currently uses a baby mannequin to train medical students.  While useful, it cannot simulate dynamic symptoms, such as a spreading rash, without damaging the mannequin.  Subsequently, we are developing an augmented reality project that overlays textures on a virtual baby, mapping these textures to QR codes affixed to the mannequin.  These projections can be changed by a moderator working on a personal computer.  Projected textures will be visible to the user wearing the AR glasses and the moderator (in the form of a preview).  Our user base consists of medical students, simulation training personnel, TAs, and professors, and is used to assess students ability to accurately diagnose infants in emergency simulations. AR has the potential to improve grading of medical students, improve student knowledge retention, and could be scaled up to train for any number of medical simulations.
 
@@ -57,71 +57,72 @@ Exceptions:
 
 **Use case 2: CHANGE MANNEQUIN’S SKIN TONE**
 
+
 Brief:
-As a trainer, I want to choose the mannequin’s skin tone in order to simulate various medical conditions. 
+As a trainer, I want to choose the mannequin’s skin tone in order to simulate various medical conditions.  
 
 Actor:
 Trainer
-Trainee
+Trainee  
 
 Post-Conditions:
-Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.
-
+Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.  
+ 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-AR view has been loaded to the system.
-AR view is available for choosing on the menu.
-The ON/OFF feature is working.
-Trainee is wearing the glasses.
+Personal PC runs Windows 10.   
+All system components are on.   
+AR view has been loaded to the system.   
+AR view is available for choosing on the menu.  
+The ON/OFF feature is working.  
+Trainee is wearing the glasses.  
 
 Triggers:
- Trainer moves the switch from OFF to ON on the desktop GUI.
+ Trainer moves the switch from OFF to ON on the desktop GUI.  
 
 Basic Flow:
-1. Trainer selects an area from the ‘Area Menu’.
-2. Trainer selects an option from a ‘Skin Tone Menu’.
-3. Trainer moves switch from OFF to ON.
-4. Trainee looks at the mannequin through the glasses.
-
+1. Trainer selects an area from the ‘Area Menu’.  
+2. Trainer selects an option from a ‘Skin Tone Menu’.  
+3. Trainer moves switch from OFF to ON.  
+4. Trainee looks at the mannequin through the glasses.   
+ 
 Exceptions: 
-1.1. No area selection: Show error message informing that area selection is required. 
-2.2. No skin tone selected: Show error message informing that skin tone  selection is required. 
-4.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
+1.1. No area selection: Show error message informing that area selection is required.   
+2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
+4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 
 
 
-**Use case 3: CHANGE CORE/LIMBS SKIN TONE.**
+**Use case 3: CHANGE CORE/LIMBS SKIN TONE.**  
 
 Brief:
-As a trainer, I want to apply skin tone changes to the mannequin as 2 different categories, core (head and trunk) and limbs (extremities).
+As a trainer, I want to apply skin tone changes to the mannequin as 2 different categories, core (head and trunk) and limbs (extremities).  
 
 Actor:
 Trainer
-Trainee
+Trainee  
 
 Post-Conditions:
-Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones.
+Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones.  
 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-In the ‘Areas Menu’, the core and limbs options are separately selectable. 
-The Skin Tone Menu is populated with at least one design.  
+Personal PC runs Windows 10.   
+All system components are on.   
+In the ‘Areas Menu’, the core and limbs options are separately selectable.   
+The Skin Tone Menu is populated with at least one design.    
 
 Triggers:
-Trainer moves the switch from OFF to ON on the desktop GUI.
+Trainer moves the switch from OFF to ON on the desktop GUI.  
 
 Basic Flow:
-Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied. 
-Trainer selects an option from a ‘Skin Tone Menu’.
-Trainer moves switch from OFF to ON.
-Trainee looks at the mannequin through the glasses.
+Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied.  
+Trainer selects an option from a ‘Skin Tone Menu’.  
+Trainer moves switch from OFF to ON.  
+Trainee looks at the mannequin through the glasses.  
 
 Exceptions: 
-1. 1. No area selection: Show message informing that no area selection has been made, default settings applied. 
-2.2. No skin tone selected: Show message informing that no skin tone selection has been made, default settings applied. 
-4.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
+1. 1. No area selection: Show message informing that no area selection has been made, default settings applied.   
+2.2. No skin tone selected: Show message informing that no skin tone selection has been made, default settings applied.   
+4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 
 
 
@@ -129,95 +130,95 @@ Exceptions:
 **Use case 4: CREATE LOCALIZED AFFECTION**
 
 Brief:
-As a trainer, I want to create localized affection (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.
+As a trainer, I want to create localized affection (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.  
 
 Actor:
 Trainer
-Trainee
+Trainee  
 
 Post-Conditions:
-Success guarantee: Trainee observes an affection on the specified area of the mannequin. 
-
+Success guarantee: Trainee observes an affection on the specified area of the mannequin.   
+ 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-Click and drag feature works properly.
-The Localized X Menu is populated with at least one design.  
+Personal PC runs Windows 10.  
+All system components are on.  
+Click and drag feature works properly.  
+The Localized X Menu is populated with at least one design.   
 
 Triggers:
-Trainer moves the switch from OFF to ON on the desktop GUI.
+Trainer moves the switch from OFF to ON on the desktop GUI.  
 
 Basic Flow:
-Trainer selects the ‘Localized?’ box from the menu. 
-Trainer selects a design from the ‘Localized X’ Menu by clicking on it.
-Trainer drags the selected design to the desired area of the mannequin model. 
-Trainer Trainer moves switch from OFF to ON.
-Trainee looks at the mannequin through the glasses.
+Trainer selects the ‘Localized?’ box from the menu.   
+Trainer selects a design from the ‘Localized X’ Menu by clicking on it.  
+Trainer drags the selected design to the desired area of the mannequin model.   
+Trainer Trainer moves switch from OFF to ON.  
+Trainee looks at the mannequin through the glasses.  
 
 Exceptions: 
-1.1. The ‘Localized?’ box is not selected. No design will be applied. 
-3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied. 
-5.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
-
+1.1. The ‘Localized?’ box is not selected. No design will be applied.   
+3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
+5.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+  
 
 
 **Use case 5:  CHANGE PERSPECTIVE**
 
 Brief:
-As a trainee, I want to see the AR mannequin coincide with the real mannequin at any angle when moving my position (and/or head’s position) with respect to it. 
+As a trainee, I want to see the AR mannequin coincide with the real mannequin at any angle when moving my position (and/or head’s position) with respect to it.   
 
 Actor:
-Trainee
+Trainee  
 
 Post-Conditions:
-Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee a change of perspective.
+Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee a change of perspective.  
 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-Trainee is wearing the glasses. 
-Trainer has turned on the AR feature. 
+Personal PC runs Windows 10.   
+All system components are on.    
+Trainee is wearing the glasses.   
+Trainer has turned on the AR feature.   
 
 Triggers:
-Trainee changes their position (or head position) with respect to the mannequin.
+Trainee changes their position (or head position) with respect to the mannequin.  
 
 Basic Flow:
-1.       Trainee looks at the mannequin through the glasses for QR code detection. 
+1.       Trainee looks at the mannequin through the glasses for QR code detection.   
 
 Exceptions: 
-1.1.  The glasses are not able to detect the QR codes and map the AR textures to it. 
-1.2. The glasses do not allow for dynamic QR code detection. 
+1.1.  The glasses are not able to detect the QR codes and map the AR textures to it.   
+1.2. The glasses do not allow for dynamic QR code detection.   
 
 
 
 **Use case 6:   HANDLE MANNEQUIN**
 
 Brief: 
-As a trainee, I want to see the AR mannequin’s movements coincide with the real mannequin’s movements.
+As a trainee, I want to see the AR mannequin’s movements coincide with the real mannequin’s movements.  
 
 Actor:
-Trainee
+Trainee  
 
 Post-Conditions:
-Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.
+Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
 
 Pre-conditions:
-Personal PC runs Windows 10. 
-All system components are on. 
-Trainee is wearing the glasses. 
-Trainer has turned on the AR feature. 
+Personal PC runs Windows 10.   
+All system components are on.   
+Trainee is wearing the glasses.   
+Trainer has turned on the AR feature.   
 
 Triggers:
-Trainee changes the mannequin’s position.
+Trainee changes the mannequin’s position.  
 
 Basic Flow:
-1.       Trainee looks at the mannequin through the glasses for QR code detection. 
+1.       Trainee looks at the mannequin through the glasses for QR code detection.   
 
 Exceptions: 
-1.1.  The glasses are not able to detect the QR codes and map the AR textures to it. 
+1.1.  The glasses are not able to detect the QR codes and map the AR textures to it.   
 
 Extensions:
-Handle a specific component of the mannequin while the rest stays in place. 
+Handle a specific component of the mannequin while the rest stays in place.   
 
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDiagram-1.jpg)
 
