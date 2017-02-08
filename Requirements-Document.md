@@ -251,7 +251,7 @@ Add design to Skin Tone Menu.
 Add design to Localized Affection Menu.  
 
 
-![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDiagram-1.jpg)
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDia.jpg)
 
 ## Technical Resources
 
