@@ -73,16 +73,17 @@ Personal PC runs Windows 10.
 All system components are on.   
 AR view has been loaded to the system.   
 AR view is available for choosing on the menu.  
-The ON/OFF feature is working.  
+The ON/OFF switch is ON.  
 Trainee is wearing the glasses.  
 
+
 Triggers:
- Trainer moves the switch from OFF to ON on the desktop GUI.  
+ Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:
 1. Trainer selects an area from the ‘Area Menu’.  
 2. Trainer selects an option from a ‘Skin Tone Menu’.  
-3. Trainer moves switch from OFF to ON.  
+3. Trainer clicks on 'Apply'.  
 4. Trainee looks at the mannequin through the glasses.   
  
 Exceptions: 
@@ -108,16 +109,17 @@ Pre-conditions:
 Personal PC runs Windows 10.   
 All system components are on.   
 In the ‘Areas Menu’, the core and limbs options are separately selectable.   
-The Skin Tone Menu is populated with at least one design.    
+The Skin Tone Menu is populated with at least one design.   
+The ON/OFF switch is ON.   
 
 Triggers:
-Trainer moves the switch from OFF to ON on the desktop GUI.  
+Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:
-Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied.  
-Trainer selects an option from a ‘Skin Tone Menu’.  
-Trainer moves switch from OFF to ON.  
-Trainee looks at the mannequin through the glasses.  
+1.Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied.  
+2.Trainer drags the option to the desired area on the mannequin.  
+3.Trainer clicks on 'Apply' on the desktop GUI.  
+4.Trainee looks at the mannequin through the glasses.  
 
 Exceptions: 
 1. 1. No area selection: Show message informing that no area selection has been made, default settings applied.   
@@ -143,22 +145,21 @@ Pre-conditions:
 Personal PC runs Windows 10.  
 All system components are on.  
 Click and drag feature works properly.  
-The Localized X Menu is populated with at least one design.   
+The 'Localized Affection Menu' is populated with at least one design. 
+The ON/OFF switch is ON.     
 
 Triggers:
-Trainer moves the switch from OFF to ON on the desktop GUI.  
+Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:
-Trainer selects the ‘Localized?’ box from the menu.   
-Trainer selects a design from the ‘Localized X’ Menu by clicking on it.  
-Trainer drags the selected design to the desired area of the mannequin model.   
-Trainer Trainer moves switch from OFF to ON.  
-Trainee looks at the mannequin through the glasses.  
+1.Trainer selects an option from the 'Localized Affection' menu.   
+2.Trainer drags the selected design to the desired area of the mannequin model.   
+3.Trainer clicks on 'Apply' on the desktop GUI.  
+4.Trainee looks at the mannequin through the glasses.  
 
-Exceptions: 
-1.1. The ‘Localized?’ box is not selected. No design will be applied.   
+Exceptions:   
 3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
-5.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
   
 
 
@@ -236,11 +237,11 @@ Design is a .jpeg file.
 
 Triggers: Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
 
-Basic Flow:
-Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
-System prompts trainer to choose a file from PC.  
-Trainer selects desired file from PC and clicks ‘Open’.  
-System loads the design file and informs status (success/failure).  
+Basic Flow:  
+1.Trainer clicks the ‘+’ button on the design Menu corner.  
+2.System prompts trainer to choose a file from PC.  
+3.Trainer selects desired file from PC and clicks ‘Open’.  
+4.System loads the design file and informs status (success/failure).  
 
 Exceptions: 
 3.1.  There are no .jpeg files in PC.  
