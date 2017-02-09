@@ -32,7 +32,7 @@ Success Guarantees:
 If OFF: trainee sees the mannequin’s skin as the default skin tone.   
 If ON: trainee sees the trainer-selected AR view.   
 
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.   
 The mannequin’s skin tone has a pre-set default value (OFF).  
@@ -42,7 +42,7 @@ Triggers:
 Trainer clicks on the ON/OFF switch on the desktop GUI.  
 
 
-Basic Flow:
+Basic Flow:  
 1. Trainer moves switch from OFF to ON.   
 2. Trainee looks at the mannequin through the glasses for QR code detection.  
 
@@ -65,10 +65,10 @@ Actor:
 Trainer
 Trainee  
 
-Post-Conditions:
+Post-Conditions:  
 Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.  
  
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.   
 AR view has been loaded to the system.   
@@ -80,13 +80,13 @@ Trainee is wearing the glasses.
 Triggers:
  Trainer clicks on 'Apply' on the desktop GUI.  
 
-Basic Flow:
+Basic Flow:  
 1. Trainer selects an area from the ‘Area Menu’.  
 2. Trainer selects an option from a ‘Skin Tone Menu’.  
 3. Trainer clicks on 'Apply'.  
 4. Trainee looks at the mannequin through the glasses.   
  
-Exceptions: 
+Exceptions:   
 1.1. No area selection: Show error message informing that area selection is required.   
 2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
@@ -105,7 +105,7 @@ Trainee
 Post-Conditions:
 Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones.  
 
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.   
 In the ‘Areas Menu’, the core and limbs options are separately selectable.   
@@ -115,13 +115,13 @@ The ON/OFF switch is ON.
 Triggers:
 Trainer clicks on 'Apply' on the desktop GUI.  
 
-Basic Flow:
+Basic Flow:  
 1.Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied.  
 2.Trainer drags the option to the desired area on the mannequin.  
 3.Trainer clicks on 'Apply' on the desktop GUI.  
 4.Trainee looks at the mannequin through the glasses.  
 
-Exceptions: 
+Exceptions:   
 1. 1. No area selection: Show message informing that no area selection has been made, default settings applied.   
 2.2. No skin tone selected: Show message informing that no skin tone selection has been made, default settings applied.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
@@ -141,7 +141,7 @@ Trainee
 Post-Conditions:
 Success guarantee: Trainee observes an affection on the specified area of the mannequin.   
  
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.  
 All system components are on.  
 Click and drag feature works properly.  
@@ -151,13 +151,13 @@ The ON/OFF switch is ON.
 Triggers:
 Trainer clicks on 'Apply' on the desktop GUI.  
 
-Basic Flow:
+Basic Flow:  
 1.Trainer selects an option from the 'Localized Affection' menu.   
 2.Trainer drags the selected design to the desired area of the mannequin model.   
 3.Trainer clicks on 'Apply' on the desktop GUI.  
 4.Trainee looks at the mannequin through the glasses.  
 
-Exceptions:   
+Exceptions:     
 3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
   
@@ -174,7 +174,7 @@ Trainee
 Post-Conditions:
 Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee a change of perspective.  
 
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.    
 Trainee is wearing the glasses.   
@@ -183,11 +183,11 @@ Trainer has turned on the AR feature.
 Triggers:
 Trainee changes their position (or head position) with respect to the mannequin.  
 
-Basic Flow:
-1.       Trainee looks at the mannequin through the glasses for QR code detection.   
+Basic Flow:  
+1.Trainee looks at the mannequin through the glasses for QR code detection.   
 
-Exceptions: 
-1.1.  The glasses are not able to detect the QR codes and map the AR textures to it.   
+Exceptions:   
+1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 1.2. The glasses do not allow for dynamic QR code detection.   
 
 
@@ -200,10 +200,9 @@ As a trainee, I want to see the AR mannequin’s movements coincide with the rea
 Actor:
 Trainee  
 
-Post-Conditions:
-Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
+Post-Conditions: Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
 
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.   
 Trainee is wearing the glasses.   
@@ -212,11 +211,11 @@ Trainer has turned on the AR feature.
 Triggers:
 Trainee changes the mannequin’s position.  
 
-Basic Flow:
-1.       Trainee looks at the mannequin through the glasses for QR code detection.   
+Basic Flow:  
+1.Trainee looks at the mannequin through the glasses for QR code detection.   
 
-Exceptions: 
-1.1.  The glasses are not able to detect the QR codes and map the AR textures to it.   
+Exceptions:  
+1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 
 Extensions:
 Handle a specific component of the mannequin while the rest stays in place.  
@@ -230,24 +229,24 @@ Actor: Trainer
 
 Post-Conditions: Success guarantee: Design added is selectable in the Menus. 
   
-Pre-conditions:
+Pre-conditions:  
 Personal PC runs Windows 10.   
 All system components are on.   
 Design is a .jpeg file.  
 
 Triggers: Trainer clicks on the ‘Add’ button next to the ‘X Menu’ label.  
 
-Basic Flow:  
+Basic Flow:    
 1.Trainer clicks the ‘+’ button on the design Menu corner.  
 2.System prompts trainer to choose a file from PC.  
 3.Trainer selects desired file from PC and clicks ‘Open’.  
 4.System loads the design file and informs status (success/failure).  
 
-Exceptions: 
+Exceptions:   
 3.1.  There are no .jpeg files in PC.  
 4.2.  JPEG file could not be loaded. System informs failure status.   
 
-Extensions:
+Extensions:  
 Add design to Skin Tone Menu.  
 Add design to Localized Affection Menu.  
 
