@@ -279,3 +279,4 @@ Most similar products are focused on a more general QR-Code -> Some form of 3D o
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/IMPORT_STATUS.png)
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/BLUE_SKIN.png)
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/BACK_RASH.png)
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/CONNECTION_FAIL.png)
