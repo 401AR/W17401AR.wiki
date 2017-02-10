@@ -278,4 +278,6 @@ Most similar products are focused on a more general QR-Code -> Some form of 3D o
 
 ## Mock UI  
 
-![use case diagram](https://github.com/401AR/IMAGES/blob/master/MockUI.pdf)
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/MockUI1.png)
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/MockUI2.png)
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/MockUI3.png)
