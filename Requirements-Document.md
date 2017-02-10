@@ -33,7 +33,6 @@ If OFF: trainee sees the mannequin’s skin as the default skin tone.
 If ON: trainee sees the trainer-selected AR view.   
 
 Pre-conditions:  
-Personal PC runs Windows 10.   
 All system components are on.   
 The mannequin’s skin tone has a pre-set default value (OFF).  
 The trainer has selected a AR view. (ON)  
@@ -68,8 +67,7 @@ Trainee
 Post-Conditions:  
 Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.  
  
-Pre-conditions:  
-Personal PC runs Windows 10.   
+Pre-conditions:    
 All system components are on.   
 AR view has been loaded to the system.   
 AR view is available for choosing on the menu.  
@@ -105,8 +103,7 @@ Trainee
 Post-Conditions:
 Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones.  
 
-Pre-conditions:  
-Personal PC runs Windows 10.   
+Pre-conditions:    
 All system components are on.   
 In the ‘Areas Menu’, the core and limbs options are separately selectable.   
 The Skin Tone Menu is populated with at least one design.   
@@ -141,8 +138,7 @@ Trainee
 Post-Conditions:
 Success guarantee: Trainee observes an affection on the specified area of the mannequin.   
  
-Pre-conditions:  
-Personal PC runs Windows 10.  
+Pre-conditions:   
 All system components are on.  
 Click and drag feature works properly.  
 The 'Localized Affection Menu' is populated with at least one design. 
@@ -174,8 +170,7 @@ Trainee
 Post-Conditions:
 Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee a change of perspective.  
 
-Pre-conditions:  
-Personal PC runs Windows 10.   
+Pre-conditions:   
 All system components are on.    
 Trainee is wearing the glasses.   
 Trainer has turned on the AR feature.   
@@ -202,8 +197,7 @@ Trainee
 
 Post-Conditions: Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
 
-Pre-conditions:  
-Personal PC runs Windows 10.   
+Pre-conditions:     
 All system components are on.   
 Trainee is wearing the glasses.   
 Trainer has turned on the AR feature.   
@@ -229,8 +223,7 @@ Actor: Trainer
 
 Post-Conditions: Success guarantee: Design added is selectable in the Menus. 
   
-Pre-conditions:  
-Personal PC runs Windows 10.   
+Pre-conditions:     
 All system components are on.   
 Design is a .jpeg file.  
 
