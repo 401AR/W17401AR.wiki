@@ -1,6 +1,6 @@
 ## Class Diagram
 
-![](https://github.com/401AR/IMAGES/blob/master/401.png)
+![](https://github.com/401AR/IMAGES/blob/master/401ar_Class_Diagram.png)
 
 ## Sequence Diagram
 
