@@ -276,3 +276,6 @@ Most similar products are focused on a more general QR-Code -> Some form of 3D o
 * Elements4D - Scans cubes to create interactive, manipulatable elements - http://www.freetech4teachers.com/2014/02/elements4d-exploring-chemistry-with.html#.WJI0U_krLIU
 * Aurasma - QR Code Scanner to interactive output - https://www.aurasma.com
 
+## Mock UI  
+
+![use case diagram](https://github.com/401AR/IMAGES/blob/master/MockUI.pdf)
