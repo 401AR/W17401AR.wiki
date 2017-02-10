@@ -28,7 +28,7 @@ Trainer
 Trainee  
 
 Post-Conditions:
-Success Guarantees:
+Success Guarantees:  
 If OFF: trainee sees the mannequin’s skin as the default skin tone.   
 If ON: trainee sees the trainer-selected AR view.   
 
