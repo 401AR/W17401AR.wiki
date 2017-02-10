@@ -217,7 +217,7 @@ Basic Flow:
 Exceptions:  
 1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 
-Extensions:
+Inclusions:
 Handle a specific component of the mannequin while the rest stays in place.  
 
 
