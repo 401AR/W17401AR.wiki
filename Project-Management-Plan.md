@@ -1,5 +1,8 @@
 ## AR Project Management
 
+
+![](https://github.com/401AR/IMAGES/blob/master/Gantt%20Project%20with%20Hard%20Deadline.png)
+
 **Note:** _Italics_ denotes non-public issues, for developers only.  They are included here to clarify the overall plan.
 
 ![project management 1](https://github.com/401AR/IMAGES/blob/master/project%20management%201.png)
