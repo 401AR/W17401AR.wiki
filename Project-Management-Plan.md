@@ -2,8 +2,8 @@
 
 **Note:** _Italics_ denotes non-public issues, for developers only.  They are included here to clarify the overall plan.
 
-![project management 1](https://github.com/401AR/IMAGES/blob/master/project%20management%201.png)
-![project management 2](https://github.com/401AR/IMAGES/blob/master/project%20management%202.png)
+![project management 1](https://github.com/401AR/IMAGES/blob/master/projectmanagement1.png)
+![project management 2](https://github.com/401AR/IMAGES/blob/master/projectmanagement2.png)
 
 ### Full Breakdown of Known Tasks
 
@@ -47,19 +47,19 @@ Github has been set up with a full list of tasks as issues, and each of these is
 **Note:** All programming tasks are to be completed in pairs (paired programming).
 
 **Avery Tan**
-* UML, AR Research
+* UML, AR Research, Programming, Testing
 
 **Christopher Hegberg**
-* UML, AR Research
+* UML, AR Research, Programming Management
 
 **Gemma Marcinkoski**
-* Project management, GANTT Charts, management visuals, and documentation
+* Project management, GANTT Charts, management visuals, documentation, programming
 
 **Michael Morris**
-* Project management and documentation
+* Project management, documentation, programming
 
 **Patricia Juarez**
-* Documentation, Use Cases, AR Research
+* Documentation, Use Cases, AR Research, programming
 
 
 ### Gantt Chart
