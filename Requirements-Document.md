@@ -79,8 +79,8 @@ Triggers:
  Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:  
-1. Trainer selects an area from the ‘Area Menu’.  
-2. Trainer selects an option from a ‘Skin Tone Menu’.  
+1. Trainer selects a colour from the 'Skin Colour Findings' Menu
+2. Trainer drags the colour to the desired area on the mannequin  
 3. Trainer clicks on 'Apply'.  
 4. Trainee looks at the mannequin through the glasses.   
  
@@ -105,15 +105,15 @@ Success Guarantee: Trainee observes the mannequin’s core and extremities havin
 
 Pre-conditions:    
 All system components are on.   
-In the ‘Areas Menu’, the core and limbs options are separately selectable.   
-The Skin Tone Menu is populated with at least one design.   
+The core and limbs options are separately selectable.   
+The 'Skin Colour Findings' are populated with at least one colour.   
 The ON/OFF switch is ON.   
 
 Triggers:
 Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:  
-1.Trainer selects an area (core or extremities) from the ‘Area Menu’  where the change will be applied.  
+1.Trainer selects a colour from the 'Skin Colour Findings' Menu. 
 2.Trainer drags the option to the desired area on the mannequin.  
 3.Trainer clicks on 'Apply' on the desktop GUI.  
 4.Trainee looks at the mannequin through the glasses.  
@@ -126,29 +126,29 @@ Exceptions:
 
 
 
-**Use case 4: CREATE LOCALIZED AFFECTION**
+**Use case 4: CREATE LOCALIZED FINDING**
 
 Brief:
-As a trainer, I want to create localized affection (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.  
+As a trainer, I want to create localized finding (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.  
 
 Actor:
 Trainer
 Trainee  
 
 Post-Conditions:
-Success guarantee: Trainee observes an affection on the specified area of the mannequin.   
+Success guarantee: Trainee observes an finding on the specified area of the mannequin.   
  
 Pre-conditions:   
 All system components are on.  
 Click and drag feature works properly.  
-The 'Localized Affection Menu' is populated with at least one design. 
+The 'Local Findings Menu' is populated with at least one design. 
 The ON/OFF switch is ON.     
 
 Triggers:
 Trainer clicks on 'Apply' on the desktop GUI.  
 
 Basic Flow:  
-1.Trainer selects an option from the 'Localized Affection' menu.   
+1.Trainer selects an option from the 'Local Findings' menu.   
 2.Trainer drags the selected design to the desired area of the mannequin model.   
 3.Trainer clicks on 'Apply' on the desktop GUI.  
 4.Trainee looks at the mannequin through the glasses.  
@@ -217,7 +217,7 @@ Handle a specific component of the mannequin while the rest stays in place.
 
 **Use case 7:   ADD A DESIGN**
 
-Brief:As a trainer, I want to add a design (skin tone or affection) to the menus.   
+Brief:As a trainer, I want to add a design (skin tone or local finding) to the menus.   
 
 Actor: Trainer  
 
@@ -240,8 +240,8 @@ Exceptions:
 4.2.  JPEG file could not be loaded. System informs failure status.   
 
 Extensions:  
-Add design to Skin Tone Menu.  
-Add design to Localized Affection Menu.  
+Add design to Skin Colour Findings Menu.  
+Add design to Local Findings Menu.  
 
 
 ![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDia.jpg)
