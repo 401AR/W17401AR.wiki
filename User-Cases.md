@@ -69,6 +69,7 @@ Exceptions:
 1.1. No area selection: Show error message informing that area selection is required.   
 2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+<br><br><br><br><br>
 
 
 
@@ -103,6 +104,7 @@ Exceptions:
 1. 1. No area selection: Show message informing that no area selection has been made, default settings applied.   
 2.2. No skin tone selected: Show message informing that no skin tone selection has been made, default settings applied.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+<br><br><br><br><br>
 
 
 
@@ -137,7 +139,8 @@ Basic Flow:
 Exceptions:     
 3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
 4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
-  
+  <br><br><br><br><br>
+
 
 
 **Use case 5:  CHANGE PERSPECTIVE**
@@ -165,6 +168,7 @@ Basic Flow:
 Exceptions:   
 1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 1.2. The glasses do not allow for dynamic QR code detection.   
+<br><br><br><br><br>
 
 
 
@@ -194,6 +198,7 @@ Exceptions:
 
 Inclusions:
 Handle a specific component of the mannequin while the rest stays in place.  
+<br><br><br><br><br>
 
 
 **Use case 7:   ADD A DESIGN**
