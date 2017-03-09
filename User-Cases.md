@@ -32,7 +32,7 @@ Trainer moves switch from ON to OFF.
 **Exceptions**: 
   1.1. The connection between the desktop system and the glasses is lost
   2.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
-<br><br><br>
+<br><br><br><br><br>
 
 
 **Use case 2: CHANGE MANNEQUIN’S SKIN TONE**
