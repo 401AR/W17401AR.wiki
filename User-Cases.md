@@ -9,14 +9,14 @@ Trainer
 Trainee  
 
 **Post-Conditions**:
-Success Guarantees:  
-If OFF: trainee sees the mannequin’s skin as the default skin tone.   
-If ON: trainee sees the trainer-selected AR view.   
+**Success Guarantees**:  
+  * If OFF: trainee sees the mannequin’s skin as the default skin tone.   
+  * If ON: trainee sees the trainer-selected AR view.   
 
 **Pre-conditions**:  
-All system components are on.   
-The mannequin’s skin tone has a pre-set default value (OFF).  
-The trainer has selected a AR view. (ON)  
+  * All system components are on.   
+  * The mannequin’s skin tone has a pre-set default value (OFF).  
+  * The trainer has selected a AR view. (ON)  
 
 **Triggers**:
 Trainer clicks on the ON/OFF switch on the desktop GUI.  
@@ -35,40 +35,40 @@ Trainer moves switch from ON to OFF.
 <br><br><br><br><br>
 
 
-**Use case 2: CHANGE MANNEQUIN’S SKIN TONE**
+###**Use case 2: CHANGE MANNEQUIN’S SKIN TONE**
 
 
-Brief:
+**Brief**:
 As a trainer, I want to choose the mannequin’s skin tone in order to simulate various medical conditions.  
 
-Actor:
+**Actor**:
 Trainer
 Trainee  
 
-Post-Conditions:  
+**Post-Conditions**:  
 Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.  
  
-Pre-conditions:    
-All system components are on.   
-AR view has been loaded to the system.   
-AR view is available for choosing on the menu.  
-The ON/OFF switch is ON.  
-Trainee is wearing the glasses.  
+**Pre-conditions**:    
+  * All system components are on.   
+  * AR view has been loaded to the system.   
+  * AR view is available for choosing on the menu.  
+  * The ON/OFF switch is ON.  
+  * Trainee is wearing the glasses.  
 
 
-Triggers:
+**Triggers**:
  Trainer clicks on 'Apply' on the desktop GUI.  
 
-Basic Flow:  
-1. Trainer selects a colour from the 'Skin Colour Findings' Menu
-2. Trainer drags the colour to the desired area on the mannequin  
-3. Trainer clicks on 'Apply'.  
-4. Trainee looks at the mannequin through the glasses.   
+**Basic Flow**:  
+  1. Trainer selects a colour from the 'Skin Colour Findings' Menu
+  2. Trainer drags the colour to the desired area on the mannequin  
+  3. Trainer clicks on 'Apply'.  
+  4. Trainee looks at the mannequin through the glasses.   
  
-Exceptions:   
-1.1. No area selection: Show error message informing that area selection is required.   
-2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
-4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+**Exceptions**:   
+  1.1. No area selection: Show error message informing that area selection is required.   
+  2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
+  4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
 <br><br><br><br><br>
 
 
