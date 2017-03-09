@@ -25,6 +25,8 @@ the AR Glasses.
 
 * **Available Local Findings Menu** - a collection of available AR localized findings that can be used in the AR simulation.
 
+* **Active Animations List** - a list containing currently active AR hologram textures running on the baby mannequin
+
 * **Mannequin/Baby Mannequin** - The current system; a physical model of a baby, featuring electronic components.
 
 * **core** -  a region of the baby mannequin consisting of the head and torso
