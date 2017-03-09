@@ -1,8 +1,5 @@
 # Welcome to the W17401AR wiki!
-
-Home for an AR medical simulation project. 
-
-Project Overview
+# Project Overview
 
 Our client currently uses a baby mannequin to train medical students.  While useful, it cannot simulate dynamic symptoms, such as a spreading rash, without damaging the mannequin.  Subsequently, we are developing an augmented reality project that overlays textures on a virtual baby, mapping these textures to QR codes affixed to the mannequin.  These projections can be changed by a moderator working on a personal computer.  Projected textures will be visible to the user wearing the AR glasses and the moderator (in the form of a preview).  Our user base consists of medical students, simulation training personnel, TAs, and professors, and is used to train students ability to accurately diagnose infants in emergency simulations. AR has the potential to improve training of medical students, improve student knowledge retention, and could be scaled up to train for any number of medical simulations.
 
