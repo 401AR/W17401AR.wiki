@@ -17,6 +17,8 @@ the AR Glasses.
 
 * **AR Hologram Texture** - any AR textures that are overlaid on top of the virtual (3D) baby model.
 
+* **Animatiion** - See AR Hologram Texture
+
 * **AR skin tone** - a type of AR hologram texture.
 
 * **AR localized finding** - a type of AR hologram texture
