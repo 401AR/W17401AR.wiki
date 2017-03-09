@@ -10,4 +10,5 @@ Team members:
   * Patricia Juarez
 
 ####Please see the links below to navigate the wiki:
+  * [Project Story Map & Gantt Chart](https://github.com/401AR/W17401AR/wiki/Project-Story-Map-and-Gantt-Chart)
   * [Test Cases](https://github.com/401AR/W17401AR/wiki/Test-Cases)
