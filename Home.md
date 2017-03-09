@@ -14,3 +14,4 @@ Our client currently uses a baby mannequin to train medical students.  While use
   * [Management Plan(Project Story Map & Gantt Chart)](https://github.com/401AR/W17401AR/wiki/Project-Management-Plan)
   * [UML Diagrams](https://github.com/401AR/W17401AR/wiki/Software-Design-Document)
   * [Test Cases](https://github.com/401AR/W17401AR/wiki/Test-Cases)
+  * [Project Glossary/Word Dictionary](https://github.com/401AR/W17401AR/wiki/Project-Glossary--Word-Dictionary)
