@@ -11,12 +11,12 @@ Trainee
 **Post-Conditions**:
 **Success Guarantees**:  
   * If OFF: trainee sees the mannequin’s skin as the default skin tone.   
-  * If ON: trainee sees the trainer-selected AR view.   
+  * If ON: trainee sees the trainer-selected AR hologram textures overlaid on top of the mannequin.   
 
 **Pre-conditions**:  
   * All system components are on.   
   * The mannequin’s skin tone has a pre-set default value (OFF).  
-  * The trainer has selected a AR view. (ON)  
+  * The trainer has selected an AR hologram texture. (ON)  
 
 **Triggers**:
 Trainer clicks on the ON/OFF switch on the desktop GUI.  
@@ -24,14 +24,14 @@ Trainer clicks on the ON/OFF switch on the desktop GUI.
 
 **Basic Flow**:  
   1. Trainer moves switch from OFF to ON.   
-  2. Trainee looks at the mannequin through the glasses for QR code detection.  
+  2. Trainee looks at the mannequin through the AR glasses.  
 
 **Alternate Flow**:
 Trainer moves switch from ON to OFF. 
 
 **Exceptions**: 
-  1.1. The connection between the desktop system and the glasses is lost
-  2.1. The glasses are not able to detect the QR codes and map the AR textures to it. 
+  1.1. The connection between the desktop application and the glasses is lost
+  2.1. The glasses are not able to detect the mannequin and map the AR hologram textures to it. 
 <br><br><br><br><br>
 
 
@@ -46,29 +46,29 @@ Trainer
 Trainee  
 
 **Post-Conditions**:  
-Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the glasses.  
+Success Guarantees: Trainee observes a recognizable change in the mannequin’s skin tone through the AR glasses.  
  
 **Pre-conditions**:    
   * All system components are on.   
-  * AR view has been loaded to the system.   
-  * AR view is available for choosing on the menu.  
+  * AR skin tone has been loaded to the system.   
+  * AR skin tone is available for choosing on the Skin Colour Findings Menu.  
   * The ON/OFF switch is ON.  
-  * Trainee is wearing the glasses.  
+  * Trainee is wearing the AR glasses.  
 
 
 **Triggers**:
- Trainer clicks on 'Apply' on the desktop GUI.  
+ Trainer clicks on 'Apply' on the desktop application GUI.  
 
 **Basic Flow**:  
-  1. Trainer selects a colour from the 'Skin Colour Findings' Menu
+  1. Trainer selects a colour from the Skin Colour Findings Menu
   2. Trainer drags the colour to the desired area on the mannequin  
   3. Trainer clicks on 'Apply'.  
-  4. Trainee looks at the mannequin through the glasses.   
+  4. Trainee looks at the mannequin through the AR glasses.   
  
 **Exceptions**:   
   1.1. No area selection: Show error message informing that area selection is required.   
-  2.2. No skin tone selected: Show error message informing that skin tone  selection is required.   
-  4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+  2.2. No skin tone selected: Show error message informing that skin tone selection is required.   
+  4.1. The glasses are not able to detect the baby mannequin and map the AR hologram textures to it.   
 <br><br><br><br><br>
 
 
@@ -83,27 +83,27 @@ Trainer
 Trainee  
 
 **Post-Conditions**:
-Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones.  
+Success Guarantee: Trainee observes the mannequin’s core and extremities having different skin tones through the AR glasses.  
 
 **Pre-conditions**:    
   * All system components are on.   
-  * The core and limbs options are separately selectable.   
-  * The 'Skin Colour Findings' are populated with at least one colour.   
+  * The core and extremities options are separately selectable.   
+  * The 'Available skin tones' menu are populated with at least one colour.   
   * The ON/OFF switch is ON.   
 
 **Triggers**:
-Trainer clicks on 'Apply' on the desktop GUI.  
+Trainer clicks on 'Apply' on the desktop application GUI.  
 
 **Basic Flow**:  
-  1.Trainer selects a colour from the 'Skin Colour Findings' Menu. 
+  1.Trainer selects a colour from the 'Available Skin Tones' Menu. 
   2.Trainer drags the option to the desired area on the mannequin.  
-  3.Trainer clicks on 'Apply' on the desktop GUI.   
-  4.Trainee looks at the mannequin through the glasses.  
+  3.Trainer clicks on 'Apply' on the desktop application GUI.   
+  4.Trainee looks at the mannequin through the AR glasses.  
 
 **Exceptions**:   
   1.1. No area selection: Show message informing that no area selection has been made, default settings applied.   
   2.2. No skin tone selected: Show message informing that no skin tone selection has been made, default settings applied.   
-  4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+  4.1. The glasses are not able to detect the baby mannequin and map the AR hologram textures to it.   
 <br><br><br><br><br>
 
 
@@ -112,33 +112,33 @@ Trainer clicks on 'Apply' on the desktop GUI.
 ###**Use case 4: CREATE LOCALIZED FINDING**
 
 **Brief**:
-As a trainer, I want to create localized finding (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.  
+As a trainer, I want to create an AR localized finding (eg. rash, bruise, discoloration, etc.) on specific parts of the mannequin.  
 
 **Actor**:
 Trainer
 Trainee  
 
 **Post-Conditions**:
-Success guarantee: Trainee observes an finding on the specified area of the mannequin.   
+Success guarantee: Trainee observes an AR localized finding on the specified area of the mannequin.   
  
 **Pre-conditions**:   
   * All system components are on.  
   * Click and drag feature works properly.  
-  * The 'Local Findings Menu' is populated with at least one design. 
+  * The 'Available Local Findings Menu' is populated with at least one design. 
   * The ON/OFF switch is ON.     
 
 **Triggers**:
-Trainer clicks on 'Apply' on the desktop GUI.  
+Trainer clicks on 'Apply' on the desktop application GUI.  
 
 **Basic Flow**:  
-  1.Trainer selects an option from the 'Local Findings' menu.   
+  1.Trainer selects an option from the 'Available Local FIndings Menu'.   
   2.Trainer drags the selected design to the desired area of the mannequin model.   
   3.Trainer clicks on 'Apply' on the desktop GUI.  
-  4.Trainee looks at the mannequin through the glasses.  
+  4.Trainee looks at the mannequin through the AR glasses.  
 
 **Exceptions**:     
 3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
-4.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+4.1. The glasses are not able to detect the baby and map the AR textures to it.   
   <br><br><br><br><br>
 
 
@@ -157,17 +157,17 @@ Success guarantee: AR mannequin is mapped to the real mannequin in real time and
 **Pre-conditions**:   
   * All system components are on.    
   * Trainee is wearing the glasses.   
-  * Trainer has turned on the AR feature.   
+  * Trainer has turned on the AR simulation.   
 
 **Triggers**:
 Trainee changes their position (or head position) with respect to the mannequin.  
 
 **Basic Flow**:  
-  1.Trainee looks at the mannequin through the glasses for QR code detection.   
+  1.Trainee looks at the mannequin through the glasses for detection.   
 
 **Exceptions**:   
-  1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
-  1.2. The glasses do not allow for dynamic QR code detection.   
+  1.1. The glasses are not able to detect the baby mannequin and map the AR hologram textures to it.   
+  1.2. The glasses do not allow for the baby detection.   
 <br><br><br><br><br>
 
 
@@ -175,26 +175,26 @@ Trainee changes their position (or head position) with respect to the mannequin.
 ###**Use case 6:   HANDLE MANNEQUIN**
 
 **Brief**: 
-As a trainee, I want to see the AR mannequin’s movements coincide with the real mannequin’s movements.  
+As a trainee, I want to see the AR hologram textures on the mannequin to move in sync with the real mannequin’s movements.  
 
 **Actor**:
 Trainee  
 
-**Post-Conditions**: Success guarantee: AR mannequin is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
+**Post-Conditions**: Success guarantee: AR hologram textures is mapped to the real mannequin in real time and allowing the trainee to manipulate it fluently.  
 
 **Pre-conditions**:     
   * All system components are on.   
-  * Trainee is wearing the glasses.   
-  * Trainer has turned on the AR feature.   
+  * Trainee is wearing the AR glasses.   
+  * Trainer has turned on the AR simulation.   
 
 **Triggers**:
 Trainee changes the mannequin’s position.  
 
 **Basic Flow**:  
-  1.Trainee looks at the mannequin through the glasses for QR code detection.   
+  1.Trainee looks at the mannequin through the glasses for detection.   
 
 **Exceptions**:  
-  1.1. The glasses are not able to detect the QR codes and map the AR textures to it.   
+  1.1. The glasses are not able to detect the baby mannequin and map the AR hologram textures to it.   
 
 **Inclusions**:
 Handle a specific component of the mannequin while the rest stays in place.  
@@ -203,11 +203,11 @@ Handle a specific component of the mannequin while the rest stays in place.
 
 ###**Use case 7:   ADD A DESIGN**
 
-**Brief**:As a trainer, I want to add a design (skin tone or local finding) to the menus.   
+**Brief**:As a trainer, I want to add an AR hologram texture to the AR simulation so that it is available for future use.   
 
 **Actor**: Trainer  
 
-**Post-Conditions**: Success guarantee: Design added is selectable in the Menus. 
+**Post-Conditions**: Success guarantee: AR hologram texture added is selectable in the Menus. 
   
 **Pre-conditions**:     
 All system components are on.   
@@ -226,5 +226,5 @@ Design is a .jpeg file.
   4.2.  JPEG file could not be loaded. System informs failure status.   
 
 **Extensions**:  
-  * Add design to Skin Colour Findings Menu.  
-  * Add design to Local Findings Menu. 
+  * Add design to Available Skin Colour Findings Menu.  
+  * Add design to Available Local Findings Menu. 
