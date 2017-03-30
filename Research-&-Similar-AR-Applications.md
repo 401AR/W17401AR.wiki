@@ -21,4 +21,20 @@
   * AR applications also currently assist in real medical procedures such as laparoscopic surgery, ndotrachael intubation, joint injections, placing local anesthesia
   * Duke University conducted a study to determine the effectiveness of AR applications in medical training
      * developed an application for Google Glasses which was used in conjunction with simulation mannequins
-     * 
+     * students make different treatment decisions on mannequins
+     * in response, a video in which an actor would act out the patient's response
+     * Students responded very well to Google Glass integration into the simulation
+  * Zhu et al. determined AR increased student learning speed and made learning easier.
+     * AR use decreased amount of time needed for practice
+     * AR provides trainers an outlet or assessment
+     * AR increases student success rates
+  * In the journal, <i>Orthopedics</i>, a report describes the use of AR in a shoulder surgery in which a remote surgeon was able to interact with the surgeon performing the procedure.
+     * This used the Virtual Interactive Presence and Augmented Reality(VIPAAR) developed at the University of Alabama.
+     * The performing surgeon wore Google Glasses which allowed the remote surgeon to view the procedure in real time 
+     * The AR application allowed the local surgeon to see the virtual interaction from the remote surgeon
+     * This application shows how it could be used as a valueble tool that provides additional support for complex and high-risk procedures.
+  
+## Creating a Holographic Teaching Tool
+
+  * Automotive repair is similar to the practise of medicine; both require diagnosis of the problem and a plan to resolve this problem
+  * Having a holographic representation of an object being studied contributes to greater student learning and accessibility but does not mean that hands-on experience is not required. 
