@@ -77,6 +77,38 @@
      * Google Glasses presented the procedure step-by-step
      * Google Glasses provided interaction between trainee and specialist
   * Telementoring allows students to perform procedures on a patient by themselves while being monitored by a more experienced doctor.
+
+## The Virtual Future of Education and Training - Shafi Ahmed, Steve Dann
+
+  * The experimental nature of VR allows the teaching process to trasfrom from being largely passive to being interactive and immersive
+  * VR's massive postential prompted the medical teaching sector to form Medical Realities, a new enterprise specialising in VR and AR-based solutions
+  * surgical training is affected by factors such as budget constraints, increased trainee numbers, reduction in working hours and patient safety concerns.
+     * these combine to reduce training oppurtunities and makes it difficult to obtain enough experience in surgical training programmes
+  * Procedural knowledge and decision-making are poorly taught in current surgical curricula
+  * Medical Realities' VR training simulations realistically simulate operating-theatre scenarios and procedures
+     * this provides students with a safe virtual environment and quantifiable analysis and feedback of performance/competance
+  * lack of trained professionals has been highlighted as a significant factor to the existence of a lack of access to surgical healthcare
+  * surgical training has remained the same for the past 2 centuries. 
+     * surgical training involves looking over someone else's shoulder in a crowded operating theatre while an operation is carried out by another surgeon
+     * this is inefficient, expensive and leads to poor engagement
+  * Competition between AR device manufacturers drive costs of devices down and make AR a viable and sae way to train surgeons in an affordable and scaleable manner
+  * Medical Realities' educational experience involves live surgical procedures captured using a 360-degree camera rig allowing students to witness surgical operations as if they were next to the performing surgeon.
+  * VR is a way to provide believable virtual exposure to 'real' patients while protecting those patients from unnecessary risks
+  * VR allows deliberate practise with feedback, exposure to uncommon or rare scenarios, reproducibility, immediate student assessments, cost reduction and increased interactivity and engagement
   
+## Virtual Nursing: Emerging Technologies in Nursing Education - Cynthia L Foronda et al.
+
+  * virtual simulation has been adopted into medical education to train physicians in various skills
+  * simulationis one way to bridge the theory/practise gap
+  * BodyExplorer is a AR application that combines the virtual world with physical reality.
+      * BodyExplorer provides 'x-ray vision' views of anatomy, physiology and clinical procedures.
+      * a physical body model is outfitted with a variety of sensors to provide measurements and feedback to learners
+      * learners can administer simulated medications and visualize the internal physiological effects on the simulated patient.
+      * eg, learners can administer an intravenous cardiac drug and observe a slowed heart beat and wave form changes on an electrocardiogram
+      * this system helps to teach intravenous medication administration, teamwork, anatomy, physiology, pharmacology and clinical procedures
+  * Microsoft's HoloLens could replace the need for cadavers and facilitate the understanding of the body.
+  * AR enables learners to view the body one aleyr at a time and facilitates proportional understanding of anatomy and physiology.
+
+
 
 
