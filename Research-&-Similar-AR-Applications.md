@@ -37,4 +37,46 @@
 ## Creating a Holographic Teaching Tool
 
   * Automotive repair is similar to the practise of medicine; both require diagnosis of the problem and a plan to resolve this problem
-  * Having a holographic representation of an object being studied contributes to greater student learning and accessibility but does not mean that hands-on experience is not required. 
+  * Having a holographic representation of an object being studied contributes to greater student learning and accessibility but does not mean that hands-on experience is not required; Practitioners need to know how tissues feel.
+  * there is general consensus that using lectures to feed students information that is regurgitated back on exams is not the best way to promote learning
+     * AR technology has the ability to transform education by combining environments of the student with the subject matter and that makes the subject matter real to the student.
+
+## The New Dawn of Virtual Reality in Healthcare: Medical Simulation and Experiential Interface - Guiseppe Riva, Brenda Kay Wiederhold
+
+  * VR health care applications began due to the need of medical practitioners to visualize complex medical data for surgery planning and during surgeries themselves.
+  * The recent trend of shifting VR from PC to mobile phones will transform health care tools and experiences
+     * Mobile devices offer more self-contained experiences and are cheaper to buy and run
+
+## The use of smart glasses in healthcare - Natalia Wrzesinska
+
+  * Smart glasses have been implemented in a number of different medical applications spanning across a multitude of specialties
+  * Head mounted displays are used in education, simulation, live-streaming of visualized data, video recording and digital photo documentation, telemedicine, telementoring, etc,..
+  * Head mounted displays can reach to voice commands, eye movements, gestures and simple tactile commands. 
+     * they can provide hands-free system which is useful in instances where practitioners are hands busy.
+  * Google Glass is a smart glass released in 2013.
+     * has high wearability
+     * has a wireless paltform
+     * runs in a well-established android system
+     * non-obtrusive human-to-human interaction
+  * Epson Moverio BT-200 and Atheer Lab DEV kit are also other smart glasses in the market
+     * have limited applicability in clinical settings
+     * law wearability(cables)
+     * OS not user-friendly
+     * obstructive human-to-human interaction
+  * Doctors and health providers believe that wearable technology can improve clinical outcome and patient care.
+  * Smart glasses can give the clinician information within their field of vision so the clinician can access the data simultaneously while performing other tasks at the same time
+  * Vorraber et al. tested Google Glasss during interventional radiology procedures
+     * Google Glasses improved concentration and supported multi-tasking.
+  * Microsoft's HoloLens can help in medical education by allowing anatomy to be taught in 3D using holographic images. 
+     * Pilot study conducted in Case Western Reserve University and Cleveland Clinic.
+     * the system allowed students to see anatomical structures in 3D and interact with holographic mannequins.
+     * students had very positive responses to this
+  * Dr Homero Rivas of Stanford University implemented AR in a surgical lab for teaching purposes
+     * A surgeon performing a procedure could see the procedure he was about to perform in steps projected onto his field of vision
+  * Dickey et al. used Google Glass to train urology residents using AR during surgery.
+     * Google Glasses presented the procedure step-by-step
+     * Google Glasses provided interaction between trainee and specialist
+  * Telementoring allows students to perform procedures on a patient by themselves while being monitored by a more experienced doctor.
+  
+
+
