@@ -29,7 +29,7 @@ Trainer clicks on the ON/OFF switch on the desktop GUI.
 Trainer moves switch from ON to OFF. 
 
 **Exceptions**: 
-  1.1. The connection between the desktop application and the glasses is lost
+  1.1. The connection between the desktop application and the glasses is lost.         
   2.1. The glasses are not able to detect the mannequin and map the AR model textures to it. 
 <br><br><br><br><br>
 
