@@ -10,7 +10,7 @@ Our client currently uses a baby mannequin to train medical students.  While use
   * Chris Hegberg, 
   * Patricia Juarez
 
-####Please see the links below to navigate the wiki:
+#### Please see the links below to navigate the wiki:
   * [Management Plan(Project Story Map & Gantt Chart)](https://github.com/401AR/W17401AR/wiki/Project-Management-Plan)
   * [User Cases](https://github.com/401AR/W17401AR/wiki/User-Cases)
   * [UML Diagrams](https://github.com/401AR/W17401AR/wiki/Software-Design-Document)
