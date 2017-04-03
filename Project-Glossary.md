@@ -15,7 +15,7 @@ the AR Glasses.
 
 * **Controller**  - The Trainer, Specialist, Processor, TA, or other staff member in charge of assessing students by manipulating simulations.
 
-* **AR Hologram Texture** - any AR textures that are overlaid on top of the virtual (3D) baby model.
+* **AR Model Texture** - any AR textures that are overlaid on top of the virtual (3D) baby model.
 
 * **Animatiion** - See AR Hologram Texture
 
