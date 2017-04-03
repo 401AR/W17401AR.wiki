@@ -11,7 +11,7 @@ Trainee
 **Post-Conditions**:
 **Success Guarantees**:  
   * If ON: trainee sees the mannequin’s skin as the default skin tone.   
-  * If OFF: trainee sees nothing through the AR glasses. 
+  * If OFF: trainee sees the offline screen through the AR glasses. 
 
 **Pre-conditions**:  
   * All desktop and network components are on (ON). 
