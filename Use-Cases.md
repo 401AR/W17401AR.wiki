@@ -66,7 +66,7 @@ Success Guarantees: Trainee observes a recognizable change in the mannequin’s 
  
 **Exceptions**:   
   1.1. No area selection available.  
-  2.2. No skin tone selected.
+  2.2. No skin tone selected.       
   4.1. The glasses are not able to detect the mannequin and map the AR model textures to it.   
 <br><br><br><br><br>
 
@@ -101,7 +101,7 @@ Trainer clicks on 'Apply' on the desktop application GUI.
 
 **Exceptions**:   
   1.1. No area selection available.   
-  2.2. No skin tone selected.
+  2.2. No skin tone selected.       
   4.1. The glasses are not able to detect the mannequin and map the AR model textures to it.   
 <br><br><br><br><br>
 
@@ -136,7 +136,7 @@ Trainer clicks on 'Apply' on the desktop application GUI.
   4.Trainee looks at the mannequin through the AR glasses.  
 
 **Exceptions**:     
-3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.   
+3.1. The area to which the design was dragged is not valid (ie. outside of  mannequin). No design will be applied.         
 4.1. The glasses are not able to detect the mannequin and map the AR textures to it.   
   <br><br><br><br><br>
 
@@ -165,7 +165,7 @@ Trainee changes their position (or head position) with respect to the mannequin.
   1.Trainee looks at the mannequin through the glasses for detection.   
 
 **Exceptions**:   
-  1.1. The glasses are not able to detect the baby mannequin and map the AR model textures to it.   
+  1.1. The glasses are not able to detect the baby mannequin and map the AR model textures to it.          
   1.2. The glasses do not allow for the mannequin detection.   
 <br><br><br><br><br>
 
