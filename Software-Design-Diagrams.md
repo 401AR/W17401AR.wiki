@@ -10,6 +10,4 @@
 
 ![Component DIagram](https://github.com/401AR/IMAGES/blob/master/401_Component_Diagram.png)
 
-## Use-case Diagram
 
-![use case diagram](https://github.com/401AR/IMAGES/blob/master/UseCaseDia.jpg)
