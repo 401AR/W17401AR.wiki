@@ -57,9 +57,6 @@ Tests will be conducted to test all functionality of the AR application in accor
    * skin tone change without specifying colour
    * Move the mannequin around and observe skin tone/localized skin findings
    * The trainee moves around and observe AR hologram textures
-   * Adding a skin tone to the collection of available AR hologram textures
-   * Adding a new AR skin tone with a wrong file extension
-   * Deleting a stored AR skin tone from the AR simulation database.
 
 **8 Features not to be Tested**
    * Ensure AR glasses camera is exactly aligned
