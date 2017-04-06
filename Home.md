@@ -17,6 +17,7 @@ Our client currently uses a baby mannequin to train medical students.  While use
   * [Storyboard and UI Mockups](https://github.com/401AR/W17401AR/wiki/Storyboard-and-UI-Mockups)
   * [Test Plan](https://github.com/401AR/W17401AR/wiki/Test-Plan)
   * [Test Cases](https://github.com/401AR/W17401AR/wiki/Test-Cases)
+  * [Test Status Report](https://github.com/401AR/W17401AR/wiki/Test-Status-Report)
   * [Technical Resources](https://github.com/401AR/W17401AR/wiki/Technical-Resources)
   * [Research and Similar AR Applications](https://github.com/401AR/W17401AR/wiki/Research-&-Similar-AR-Applications)
   * [Project Glossary/Word Dictionary](https://github.com/401AR/W17401AR/wiki/Project-Glossary--Word-Dictionary)
