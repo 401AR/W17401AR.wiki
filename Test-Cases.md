@@ -14,7 +14,7 @@
    3. On the welcome screen, click the green 'Enter' arrow
    4. In the main screen, click on the top right 'On' button to turn the system on
 
-**Expected Result**: a pop-up dialog states that connection to the AR glasses has been established and the application is ready to use. The top right button changes text from 'On' to 'Off'.
+**Expected Result**: the application moves from the 'Offline' screen to the 'Online' screen.
 <br><br><br>
 
 
@@ -28,7 +28,7 @@
 
 **Actor**: Trainer
 
-**Precondition**: the AR simulation is not running and is unitialized
+**Precondition**: the AR simulation is not running and is uninitialized
 
 **Assumption**: the necessary software is installed on the trainer's computer
 
@@ -37,7 +37,7 @@
    2. On the welcome screen, click the green 'Enter' arrow
    3. In the main screen, click on the top right 'On' button to turn the system on
 
-**Expected result**: a pop-up dialog states that the connection to the glasses cannot be established and the trainer remains at the top right button shows the unchanged 'On' text.
+**Expected result**: Connection error occurs and the application remains on the 'Offline' screen
 <br><br><br>
 
 
