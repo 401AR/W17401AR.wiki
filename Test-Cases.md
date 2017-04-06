@@ -69,7 +69,7 @@
 
 
 
-<h3>TC05: skin tone change to unspecified region of the mannequin</h3>
+<h3>TC04: skin tone change to unspecified region of the mannequin</h3>
 
 **Description**: A trainer, from the trainer's computer, selects an AR skin tone to apply to the mannequin but does not specify the region.
 
@@ -91,7 +91,7 @@
 
 
 
-<h3>TC06: skin tone change without specifying colour</h3>
+<h3>TC05: skin tone change without specifying colour</h3>
 
 **Description**: A trainer, from the trainer's computer, selects a region on the baby to apply an AR skin tone to but does not specify the skin tone selection.
 
@@ -117,7 +117,7 @@
 
 
 
-<h3>TC09: Move the mannequin around and observe skin tone/localized skin fidnings</h3>
+<h3>TC06: Move the mannequin around and observe skin tone/localized skin fidnings</h3>
 
 **Description**: a trainee moves the baby mannequin around and observes the active skin tone/skin findings animations.
 
@@ -138,7 +138,7 @@
 <br><br><br>
 
 
-<h3>TC10: The trainee moves around and observe AR hologram textures</h3>
+<h3>TC07: The trainee moves around and observe AR hologram textures</h3>
 
 **Description**: a trainee moves around and observes the active skin tone/skin findings animations on the baby mannequin.
 
