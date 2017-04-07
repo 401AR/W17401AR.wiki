@@ -13,7 +13,7 @@ Our client currently uses a baby mannequin to train medical students.  While use
 #### Please see the links below to navigate the wiki:
   * [Management Plan(Project Story Map & Gantt Chart)](https://github.com/401AR/W17401AR/wiki/Project-Management-Plan)
   * [User Cases](https://github.com/401AR/W17401AR/wiki/User-Cases)
-  * [UML Diagrams](https://github.com/401AR/W17401AR/wiki/Software-Design-Document)
+  * [UML Diagrams](https://github.com/401AR/W17401AR/wiki/Project-Management-Plan)
   * [Storyboard and UI Mockups](https://github.com/401AR/W17401AR/wiki/Storyboard-and-UI-Mockups)
   * [Test Plan](https://github.com/401AR/W17401AR/wiki/Test-Plan)
   * [Test Cases](https://github.com/401AR/W17401AR/wiki/Test-Cases)
