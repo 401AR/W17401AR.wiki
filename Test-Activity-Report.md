@@ -1,0 +1,9 @@
+-| Modue | Scenarios                                               | Responsible Tester | Date of Execution | Test Status | Comments                                                                          |		
+-|-------|---------------------------------------------------------|--------------------|-------------------|-------------|-----------------------------------------------------------------------------------|		
+-| TC01  | Turning on AR simulation and initialize                 | Avery              | 5th April 2017    | PASS        | System starts and initializes as expected                                         |		
+-| TC02  | Attempt initialization with AR glasses turned off       | Avery              | 5th April 2017    | PASS        | System has connection error and does not move to the 'Online' screen              |		
+-| TC03  | Test Skin tone change on core region of the mannequin   | Avery              | 5th April 2017    | PASS        | Visible skin tone change observed                                                 |		
+-| TC04  | Skin tone change to unspecified region of the mannequin | Avery              | 5th April 2017    | PASS        | Skin tone change does not register and no observable skin tone change is observed |		
+-| TC05  | Skin tone change without specifying colour              | Avery              | 5th April 2017    | PASS        | Skin tone change does not register and no observable skin tone change is observed |		
+-| TC06  | Move mannequin around and observe skin tone             | Avery              | 5th April 2017    | PASS        | Tracking works as best as expected                                                |		
+-| TC07  | Trainee moves around and observes AR hologram textures  | Avery              | 5th April 2017    | PASS        | Animations stay in place                                                          |
